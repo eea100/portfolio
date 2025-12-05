@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projetos | Eduardo Esteves de Albuquerque</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projetos de Eduardo Esteves de Albuquerque em programação, web e Arduino.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">EEA</div>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html" class="active">Projetos</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+      🌓
+    </button>
+  </header>
+
+  <main>
+    <section class="section">
+      <h1>Projetos</h1>
+      <p>Alguns projetos e ideias que representam o que estou estudando e desenvolvendo no momento.</p>
+    </section>
+
+    <section class="section" aria-labelledby="grid-projetos">
+      <h2 id="grid-projetos">Lista de projetos</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Sensor de postura com Arduino</h3>
+          <p>
+            Sistema com Arduino e sensor MPU6050 para monitorar a postura, registrar desvios acima de um tempo
+            máximo e exibir os dados em uma interface web.
+          </p>
+          <p class="card-tags">Tecnologias: C/C++ (Arduino), HTML, CSS, JavaScript</p>
+        </article>
+
+        <article class="card">
+          <h3>Portfólio Pessoal</h3>
+          <p>
+            Site estático usando HTML, CSS e JavaScript com layout responsivo, navegação simples entre páginas
+            e modo claro/escuro.
+          </p>
+          <p class="card-tags">Tecnologias: HTML, CSS (Flexbox &amp; Grid), JavaScript</p>
+        </article>
+
+        <article class="card">
+          <h3>Páginas “Sobre mim” em HTML</h3>
+          <p>
+            Desenvolvimento de páginas biográficas usando apenas HTML e CSS, com foco em semântica, acessibilidade
+            e boa estruturação de conteúdo.
+          </p>
+          <p class="card-tags">Tecnologias: HTML, CSS</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> - Portfólio de Eduardo Esteves de Albuquerque</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio | Eduardo Esteves de Albuquerque</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Eduardo Esteves de Albuquerque, estudante de Ciência da Computação na CESAR School.">
+  <link rel="stylesheet" href="/style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">EEA</div>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html" class="active">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema">
+      🌓
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="tagline">Olá, eu sou</p>
+        <h1>Eduardo Esteves de Albuquerque</h1>
+        <p class="subtitle">
+          Estudante de <strong>Ciência da Computação</strong> na CESAR School.<br>
+          Interesse em <strong>programação</strong>, <strong>Arduino</strong>, <strong>desenvolvimento web</strong> e projetos que unem tecnologia e prática.
+        </p>
+        <div class="hero-actions">
+          <a href="projetos.html" class="btn primary">Ver projetos</a>
+          <a href="sobre.html" class="btn outline">Mais sobre mim</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>Stack atual</h2>
+        <ul>
+          <li>Python</li>
+          <li>JavaScript</li>
+          <li>HTML &amp; CSS</li>
+          <li>C/C++ (Arduino)</li>
+        </ul>
+        <h3>Contato rápido</h3>
+        <ul class="contact-list">
+          <li><strong>E-mail:</strong> <a href="mailto:eea@cesar.school">eea@cesar.school</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/eduardo-esteves-de-albuquerque-81381637b/" target="_blank" rel="noopener noreferrer">/eduardo-esteves-de-albuquerque</a></li>
+          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/esteves.alb/" target="_blank" rel="noopener noreferrer">@esteves.alb</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://api.whatsapp.com/send?phone=5581984105103" target="_blank" rel="noopener noreferrer">+55 (81) 98410-5103</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="section-destaques">
+      <h2 id="section-destaques">Destaques</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <h3>Sensor de postura com Arduino</h3>
+          <p>Projeto usando Arduino e sensor MPU6050 para monitorar postura e registrar alertas em interface web.</p>
+        </article>
+        <article class="card">
+          <h3>Sites pessoais e biografias</h3>
+          <p>Desenvolvimento de páginas estáticas usando HTML, CSS e JavaScript para portfólios e páginas “Sobre mim”.</p>
+        </article>
+        <article class="card">
+          <h3>Explorando integrais e lógica</h3>
+          <p>Prática constante de cálculo, algoritmos e resolução de problemas para fortalecer base em computação.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> - Portfólio de Eduardo Esteves de Albuquerque</p>
+  </footer>
+</body>
+</html>
